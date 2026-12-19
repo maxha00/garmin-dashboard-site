@@ -1,0 +1,737 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trainings-Cockpit//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trainings-Cockpit
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:f73334b0452e9bceba5c@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:🚴 Rad Long Ride · 120 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Leistungszone 2 · Wie im Plan.
+END:VEVENT
+BEGIN:VEVENT
+UID:dd7548f8cdc70fab7266@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:🏃 Lauf Zone 2 + Antritte · 55 min
+TRANSP:TRANSPARENT
+DESCRIPTION:HF-Zone 2 · Lockerer Lauf zum Wochenauftakt. Am Ende 4-6 x 15
+  s zügige Antritte (ca. 90 % Tempo\, volle Erholung dazwischen) -- hält
+  Schrittfrequenz und Laufökonomie wach\, kostet kaum Erholung.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a9c556e5678a4503b9c@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:🏋️ Hyrox-Grundlagenkraft · 30 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Ganzkörper-Grundlage: Kniebeugen und Ausfallschritte mit Zusa
+ tzgewicht\, Rudern/Carries\, Rumpf -- bereitet Beine und Rumpf aufs spät
+ ere Hyrox-Stationstraining vor und macht die Beine stoßfester für lange
+  Läufe.
+END:VEVENT
+BEGIN:VEVENT
+UID:164d8081a1fbc92e8621@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🚴 Rad Z2 · 55 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Leistungszone 2 oben · Rad ist in dieser Saison Erhalt\, kein
+  Leistungsziel -- diese Einheit plus die längere Ausfahrt am Wochenende 
+ halten die Basis (ca. 4 h/Woche\, Spitze max. 5 h)\, ohne Zeit vom Laufau
+ fbau wegzunehmen.
+END:VEVENT
+BEGIN:VEVENT
+UID:3c074adc60b9789b9f38@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:🏃 Lauf Longrun · 100 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Zone 2\, obere Hälfte · Längste Laufeinheit der Woche\, gle
+ ichmäßig locker -- 100 statt 130 min.
+END:VEVENT
+BEGIN:VEVENT
+UID:127e77c11ff5c50df01b@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:🚴 Rad Lockerfahrt (nach dem Longrun) · 35 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Leistungszone 1-2 · Locker kurbeln\, hohe Trittfrequenz -- sp
+ ült die Beine nach dem Longrun aus.
+END:VEVENT
+BEGIN:VEVENT
+UID:c23c9105a75f72874c9a@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:🏃 Lauf Zone 2 + 6 Antritte · 50 min
+TRANSP:TRANSPARENT
+DESCRIPTION:HF-Zone 2 · Locker wieder reinkommen\, am Ende 6 x 15 s zügi
+ g mit voller Erholung. Bei Knieschmerzen abbrechen und bis Samstag auf di
+ e Rolle.
+END:VEVENT
+BEGIN:VEVENT
+UID:c40eb1686207afa844cd@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🚴 Rad locker (Rolle) · 60 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Leistungszone 1-2 · Statt der Hügel: frische Beine für den 
+ Longrun am Samstag und den FTP-Test.
+END:VEVENT
+BEGIN:VEVENT
+UID:c34ffce2cb8a91be21a6@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:🏃 Lauf Longrun (nachgeholt) · 90 min
+TRANSP:TRANSPARENT
+DESCRIPTION:HF-Zone 2 · Der Longrun vom Mittwoch: 85-90 min\, ruhig und g
+ leichmäßig.
+END:VEVENT
+BEGIN:VEVENT
+UID:6d07071fcd512416fdbd@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:🚴 Rad locker (freiwillig) · 60 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Leistungszone 1-2 · Nur wenn die Beine gut sind\, bis 75 min 
+ möglich. Sonst Ruhetag.
+END:VEVENT
+BEGIN:VEVENT
+UID:1ef939fa52bf4a965740@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:🚴 Rad locker (vor dem FTP-Test) · 45 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Leistungszone 1-2 · Nur die Beine lockern\, damit du morgen f
+ risch in den FTP-Test gehst.
+END:VEVENT
+BEGIN:VEVENT
+UID:0690143792bb7c7724bf@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:🚴 FTP-Test 20 min (Zwift) · 60 min
+TRANSP:TRANSPARENT
+DESCRIPTION:20 min so gleichmäßig hart wie möglich · Neue Rollen-FTP =
+  95 % deiner besten 20 Minuten. Gut einfahren\, Ventilator an\, vorher Ko
+ hlenhydrate. Nur machen\, wenn du dich erholt fühlst.
+END:VEVENT
+BEGIN:VEVENT
+UID:4c734b518e2394fbe5f7@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🏋️ Hyrox-Grundlagenkraft · 30 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Ganzkörper-Grundlage: Kniebeugen und Ausfallschritte mit Zusa
+ tzgewicht\, Rudern/Carries\, Rumpf -- bereitet Beine und Rumpf aufs spät
+ ere Hyrox-Stationstraining vor und macht die Beine stoßfester für lange
+  Läufe.
+END:VEVENT
+BEGIN:VEVENT
+UID:885576d8cab1e31676a4@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🏃 Pflichtlauf locker · 60 min
+TRANSP:TRANSPARENT
+DESCRIPTION:HF-Zone 2 · Der eine feste Lauf pro Woche: hält Sehnen\, Kno
+ chen und Waden ans Laufen gewöhnt. Wird bei Nässe oder Glätte auf den 
+ trockensten Tag gelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:3bebddd68941cad4a322@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:🏃 Lauf bei gutem Wetter · 40 min
+TRANSP:TRANSPARENT
+DESCRIPTION:HF-Zone 2 · Kurzer zweiter Lauf\, nur bei trockenem Wetter. S
+ onst wird er zur Radeinheit.
+END:VEVENT
+BEGIN:VEVENT
+UID:0086f99b2a6a68dc41f7@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🏋️ Hyrox-Grundlagenkraft · 30 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Ganzkörper-Grundlage: Kniebeugen und Ausfallschritte mit Zusa
+ tzgewicht\, Rudern/Carries\, Rumpf -- bereitet Beine und Rumpf aufs spät
+ ere Hyrox-Stationstraining vor und macht die Beine stoßfester für lange
+  Läufe.
+END:VEVENT
+BEGIN:VEVENT
+UID:a8167088a1eab6c21d7a@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🚴 Rad Zone 2 (Rolle) · 55 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Leistungszone 2 oben · Grundlage auf der Rolle statt eines La
+ ufs: gleicher Reiz für Herz und Kreislauf\, ohne Nässe\, Glätte und St
+ oßbelastung.
+END:VEVENT
+BEGIN:VEVENT
+UID:37b54afe43afe1f27350@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:🚴 Rad Long Ride · 75 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Leistungszone 2 · Wochenend-Ausfahrt\, nur noch Erhalt: zusam
+ men mit Dienstag und der kurzen Mittwochs-Lockerfahrt ca. 4 h Rad pro Woc
+ he\, in der Spitze max. 5 h. Wechselt wöchentlich mit Samstag/Sonntag.
+END:VEVENT
+BEGIN:VEVENT
+UID:863cb101887dda99aa93@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🚴 Rad Zone 2 (Rolle) · 55 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Leistungszone 2 oben · Grundlage auf der Rolle statt eines La
+ ufs: gleicher Reiz für Herz und Kreislauf\, ohne Nässe\, Glätte und St
+ oßbelastung.
+END:VEVENT
+BEGIN:VEVENT
+UID:53e39b24c65628fb6c14@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:🏋️ Hyrox-Grundlagenkraft · 30 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Ganzkörper-Grundlage: Kniebeugen und Ausfallschritte mit Zusa
+ tzgewicht\, Rudern/Carries\, Rumpf -- bereitet Beine und Rumpf aufs spät
+ ere Hyrox-Stationstraining vor und macht die Beine stoßfester für lange
+  Läufe.
+END:VEVENT
+BEGIN:VEVENT
+UID:88fa522d652237a688b1@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:🚴 Rad Z2 · 55 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Leistungszone 2 oben · Rad ist in dieser Saison Erhalt\, kein
+  Leistungsziel -- diese Einheit plus die längere Ausfahrt am Wochenende 
+ halten die Basis (ca. 4 h/Woche\, Spitze max. 5 h)\, ohne Zeit vom Laufau
+ fbau wegzunehmen.
+END:VEVENT
+BEGIN:VEVENT
+UID:f2d04aa5d4ec187edaa9@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🏃 Pflichtlauf locker · 70 min
+TRANSP:TRANSPARENT
+DESCRIPTION:HF-Zone 2 · Der eine feste Lauf pro Woche: hält Sehnen\, Kno
+ chen und Waden ans Laufen gewöhnt. Wird bei Nässe oder Glätte auf den 
+ trockensten Tag gelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:c65b52e0b13a67819617@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:🚴 Rad Lockerfahrt · 45 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Leistungszone 1-2 · Locker kurbeln\, hohe Trittfrequenz\, kei
+ n Druck aufs Pedal -- spült die Beine nach dem Longrun aus. Eigene kurze
+  Einheit statt noch einer langen\, damit das Rad in Summe bei ca. 4 h ble
+ ibt.
+END:VEVENT
+BEGIN:VEVENT
+UID:c05a9758115354548538@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:🏃 Lauf bei gutem Wetter · 40 min
+TRANSP:TRANSPARENT
+DESCRIPTION:HF-Zone 2 · Kurzer zweiter Lauf\, nur bei trockenem Wetter. S
+ onst wird er zur Radeinheit.
+END:VEVENT
+BEGIN:VEVENT
+UID:b95d33d2035cd16609c8@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:🏋️ Hyrox-Grundlagenkraft · 30 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Ganzkörper-Grundlage: Kniebeugen und Ausfallschritte mit Zusa
+ tzgewicht\, Rudern/Carries\, Rumpf -- bereitet Beine und Rumpf aufs spät
+ ere Hyrox-Stationstraining vor und macht die Beine stoßfester für lange
+  Läufe.
+END:VEVENT
+BEGIN:VEVENT
+UID:67c2f4afbd617a06ea16@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🚴 Rad-Intervalle 3 x 8 min (Rolle) · 75 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Leistungszone 4\, 3 x 8 min · Die eine harte Einheit der Woch
+ e: Schwellenintervalle mit den Wattwerten aus deiner Rollen-FTP. Alles an
+ dere bleibt locker.
+END:VEVENT
+BEGIN:VEVENT
+UID:b978a85e01ab63d0e638@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🚴 Rad Long Ride · 120 min
+TRANSP:TRANSPARENT
+DESCRIPTION:Leistungszone 2 · Wochenend-Ausfahrt\, nur noch Erhalt: zusam
+ men mit Dienstag und der kurzen Mittwochs-Lockerfahrt ca. 4 h Rad pro Woc
+ he\, in der Spitze max. 5 h. Wechselt wöchentlich mit Samstag/Sonntag.
+END:VEVENT
+BEGIN:VEVENT
+UID:2e84fb3c5e3c5007347e@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART:20270119T123000Z
+DTEND:20270119T140000Z
+SUMMARY:📝 Prüfung: Informatik I
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prüfung: Informatik I
+TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prüfung: Informatik I
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4e7d9fcd54e963c8876d@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART:20270121T070000Z
+DTEND:20270121T093000Z
+SUMMARY:📝 Prüfung: Mathematik I
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prüfung: Mathematik I
+TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prüfung: Mathematik I
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:95c6768d5e19a2ea02d7@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART:20270123T083000Z
+DTEND:20270123T100000Z
+SUMMARY:📝 Prüfung: Elektrotechnik/Elektronik
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prüfung: Elektrotechnik/Elektronik
+TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prüfung: Elektrotechnik/Elektronik
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85ff29f4a68cfa7a9c4c@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART:20270126T120000Z
+DTEND:20270126T133000Z
+SUMMARY:📝 Prüfung: Grundlagen der Wirtschaftswissenschaften
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prüfung: Grundlagen der Wirtschaftswissenschaften
+TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prüfung: Grundlagen der Wirtschaftswissenschaften
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d988fa005daf082adcdb@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART:20270128T123000Z
+DTEND:20270128T140000Z
+SUMMARY:📝 Prüfung: Werkstofftechnik
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prüfung: Werkstofftechnik
+TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prüfung: Werkstofftechnik
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b87d62682419eff95e0b@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART:20270130T100000Z
+DTEND:20270130T120000Z
+SUMMARY:📝 Prüfung: Technische Grundlagen I
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prüfung: Technische Grundlagen I
+TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prüfung: Technische Grundlagen I
+TRIGGER:-PT120M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3208fc084a7bc9b98600@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:📚 Lernen 2\,8 h: Mathe
+TRANSP:TRANSPARENT
+DESCRIPTION:Mathe: Mengen\, Zahlen\, Aussagenlogik (75 min)\n  – Mengeno
+ perationen\, Zahlenmengen ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ\n  – Rechengesetz
+ e\, Prozentrechnung\, Termumformungen ohne Fehler\n  – Aussagenlogik\, 
+ Beweis durch Kontraposition\, √2 irrational\nMathe: Funktionen & Umkehr
+ funktion (90 min)\n  – Definitions-/Wertebereich bestimmen\n  – Symme
+ trie\, Monotonie\, injektiv/surjektiv/bijektiv\n  – Umkehrfunktion rech
+ nerisch und am Graphen
+END:VEVENT
+BEGIN:VEVENT
+UID:f38b54a5f3edd09aa3c4@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:📚 Lernen 3\,2 h: Mathe · E-Technik · WiWi
+TRANSP:TRANSPARENT
+DESCRIPTION:Mathe: Trigonometrie (75 min)\n  – sin\, cos\, tan am Einhei
+ tskreis\, Bogenmaß\n  – allgemeine Sinusfunktion a·sin(b(x−c))+d: P
+ arameter ablesen\n  – Nullstellen/Extrema trigonometrischer Funktionen\
+ nE-Technik: Grundgrößen & Ohmsches Gesetz (75 min)\n  – Ladung\, Stro
+ m\, Spannung\, elektrisches Feld\n  – Ohmsches Gesetz\, Leiterwiderstan
+ d R = ρ·l/A\, Temperaturabhängigkeit\n  – Normreihen\, Farbcode\nWiW
+ i: Wirtschaften: Bedürfnisse & Güter (45 min)\n  – Bedürfnisarten\, 
+ Maslow-Pyramide\n  – Güterarten (frei/knapp\, Konsum/Investition\, Sub
+ stitut/Komplement)\n  – ökonomisches Prinzip (Maximal-/Minimalprinzip)
+END:VEVENT
+BEGIN:VEVENT
+UID:853a4f9701e973a93dc8@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:📚 Lernen 2\,8 h: Mathe · TG/Statik
+TRANSP:TRANSPARENT
+DESCRIPTION:Mathe: Lineare Gleichungssysteme (Gauß) (90 min)\n  – Gauß
+ -Verfahren sicher rechnen\n  – eindeutig / keine / unendlich viele Lös
+ ungen erkennen und Lösungsmenge notieren\n  – LGS aus Textaufgabe aufs
+ tellen\nTG/Statik: Axiome\, Kraft\, Freischneiden (75 min)\n  – Axiome 
+ der Statik\n  – Kraft als Vektor\, Schnittprinzip\n  – Freikörperbil
+ d sauber zeichnen
+END:VEVENT
+BEGIN:VEVENT
+UID:a83812045475bc7c8a62@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:📚 Lernen 3 h: Mathe · E-Technik
+TRANSP:TRANSPARENT
+DESCRIPTION:Mathe: Vektoren & Skalarprodukt (90 min)\n  – Vektor­rechnu
+ ng\, Linearkombination\, lineare (Un-)Abhängigkeit\, Basis\n  – Skalar
+ produkt\, Länge\, Winkel zwischen Vektoren\n  – Projektion eines Vekto
+ rs\nE-Technik: Reihe\, Parallel\, Kirchhoff (90 min)\n  – Reihen-/Paral
+ lelschaltung\, Ersatzwiderstand\n  – Maschen- und Knotenregel anwenden\
+ n  – Spannungsteiler (belastet/unbelastet)\, Leistung P = U·I
+END:VEVENT
+BEGIN:VEVENT
+UID:61ea6ce0e282f84f2bae@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:📚 Lernen 2\,8 h: Mathe · TG/Statik
+TRANSP:TRANSPARENT
+DESCRIPTION:Mathe: Kreuzprodukt & Geraden im Raum (90 min)\n  – Kreuzpro
+ dukt\, Flächeninhalt Parallelogramm/Dreieck\n  – Geradengleichung aus 
+ zwei Punkten\n  – Lage zweier Geraden (identisch/parallel/schneidend/wi
+ ndschief)\, Abstand Punkt–Gerade\nTG/Statik: Zentrales Kräftesystem (7
+ 5 min)\n  – Kräfte zerlegen/zusammensetzen (grafisch + rechnerisch)\n 
+  – Gleichgewicht ΣFx = 0\, ΣFy = 0
+END:VEVENT
+BEGIN:VEVENT
+UID:b5d636dd1ad9cadeb308@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:📚 Lernen 3\,2 h: Mathe · Info · WiWi
+TRANSP:TRANSPARENT
+DESCRIPTION:Mathe: Ebenen im Raum (90 min)\n  – Parameter-\, Normalen-\,
+  Koordinatenform ineinander umrechnen\n  – Hesse-Normalform\, Abstand P
+ unkt–Ebene\n  – Lage Ebene–Gerade\, Ebene–Ebene\, Schnittpunkt/Sc
+ hnittgerade\nInfo: Algorithmus & Strukturelemente erkennen (60 min)\n  
+ – Algorithmus definieren + Kriterien (endlich\, eindeutig\, ausführbar
+  …)\n  – in fremdem Code Folge\, Auswahl\, kopf-/fußgesteuerte Schle
+ ife und Zählschleife erkennen\n  – Struktogramm/Pseudocode LESEN und s
+ agen\, was herauskommt\nWiWi: Wirtschaftskreislauf (45 min)\n  – Wirtsc
+ haftssubjekte und Sektoren\n  – einfacher vs. erweiterter Kreislauf zei
+ chnen\n  – Transaktionsarten\, Transaktionskosten
+END:VEVENT
+BEGIN:VEVENT
+UID:bb876c049a274b983c76@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:📚 Lernen 4\,2 h: Mathe · E-Technik · TG/Statik
+TRANSP:TRANSPARENT
+DESCRIPTION:Mathe: Matrizen & Inverse (90 min)\n  – Matrizen addieren/mu
+ ltiplizieren (nicht kommutativ!)\n  – LGS als A·x = b schreiben\n  –
+  Inverse mit Gauß-Jordan berechnen und Probe machen\nE-Technik: Kondensa
+ tor & Spule (Gleichstrom) (75 min)\n  – Kapazität\, Reihen-/Parallelsc
+ haltung von C\n  – Lade-/Entladekurve\, τ = R·C\n  – Induktivität\
+ , Energie in C und L\nTG/Statik: Lagerreaktionen I (90 min)\n  – Lagera
+ rten (Fest-\, Los-\, Einspannung)\n  – Moment\, drei Gleichgewichtsbedi
+ ngungen\n  – Lagerkräfte am Balken
+END:VEVENT
+BEGIN:VEVENT
+UID:5e2b8ab3cbe54594caca@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:📚 Lernen 3\,8 h: Mathe · Info · Werkstoff
+TRANSP:TRANSPARENT
+DESCRIPTION:Mathe: Determinanten\, Cramer\, Eigenwerte (90 min)\n  – 2×
+ 2/3×3-Determinante (Sarrus\, Entwicklung)\, Dreiecksmatrix\n  – Cramer
+ sche Regel\, Rang\, Lösbarkeit\n  – Eigenwerte und Eigenvektoren einer
+  2×2-Matrix\nInfo: Code lesen: Schleifen tracen (75 min)\n  – Wertetab
+ elle (a\, b\, u …) Durchlauf für Durchlauf ausfüllen – wie Probekla
+ usur Aufgabe 7\n  – Ergebnis von for/while/if-Konstrukten in Matlab vor
+ hersagen\n  – Fallen: Abbruchbedingung\, Zähler ändert sich in der Sc
+ hleife\, Off-by-one\nWerkstoff: Werkstoffklassen\, Bindungen\, Leitfähig
+ keit (60 min)\n  – Werkstoffgruppen + typische Eigenschaften\n  – war
+ um Metalle leiten (freie Elektronen) – Wärme UND Strom\n  – R/F-Klas
+ siker: verformt/legiert/heiß ⇒ Leitfähigkeit SINKT (CuNi40 < Cu\, Cu 
+ bei 500 °C schlechter)
+END:VEVENT
+BEGIN:VEVENT
+UID:2a1c3517363722265337@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:📚 Lernen 3\,8 h: Mathe · E-Technik · TG/Statik
+TRANSP:TRANSPARENT
+DESCRIPTION:Mathe: Polynome & Nullstellen (75 min)\n  – Polynomdivision\
+ , p-q-Formel\, Linearfaktorzerlegung\n  – Nullstellen raten + Horner/Di
+ vision\n  – Grad\, Verhalten für x → ±∞\nE-Technik: Wechselstrom-
+ Grundlagen (75 min)\n  – Periodendauer\, Frequenz\, Kreisfrequenz\n  
+ – Spitzen-\, Effektiv-\, Mittelwert (Faktor √2)\n  – Zeigerdarstell
+ ung\, Phasenverschiebung\nTG/Statik: Lagerreaktionen II (75 min)\n  – s
+ chräge Kräfte\, Streckenlasten\n  – Rahmen/geknickte Träger
+END:VEVENT
+BEGIN:VEVENT
+UID:380f4fd12661d42effc7@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:📚 Lernen 3\,5 h: Mathe · Info · Werkstoff
+TRANSP:TRANSPARENT
+DESCRIPTION:Mathe: Gebrochen-rationale Funktionen (75 min)\n  – Definiti
+ onslücken: Polstelle vs. hebbare Lücke\n  – waagrechte/schiefe Asympt
+ oten über Zähler-/Nennergrad\n  – Skizze anhand Null-/Polstellen\nInf
+ o: Informatik\, Automaten\, Information (45 min)\n  – Definition Inform
+ atik + 4 Teilgebiete\n  – Was ist ein Automat? Beispiele\n  – Informa
+ tion vs. Daten vs. Nachricht\nWerkstoff: Kristallgitter\, Allotropie\, Gi
+ tterfehler (90 min)\n  – krz\, kfz\, hdp SKIZZIEREN + je 2 Beispiele (F
+ e-α\, Al/Cu\, Mg/Zn)\n  – Einfluss des Gitters auf Verformbarkeit (kfz
+  duktil\, hdp spröde)\n  – Allotropie/Polymorphie des Eisens mit besch
+ riftetem Abkühl-Diagramm (911 °C\, 1392 °C) + Nutzen (Härten!)\n  –
+  Gitterfehler 0D–3D\, Ein- vs. polykristallin\, Textur/Anisotropie
+END:VEVENT
+BEGIN:VEVENT
+UID:b60462baa86387fffb59@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:📚 Lernen 4 h: Mathe · E-Technik · TG/Statik
+TRANSP:TRANSPARENT
+DESCRIPTION:Mathe: Exponential- und Logarithmusfunktion (60 min)\n  – Re
+ chenregeln für e^x und ln x\n  – Exponential- und Logarithmusgleichung
+ en lösen\n  – Wachstum/Abkühlung modellieren\nE-Technik: R\, C\, L an
+  Wechselspannung (90 min)\n  – Blindwiderstand X_C = 1/(ωC)\, X_L = ω
+ L\n  – Impedanz einer RC-/RL-Reihenschaltung\, Phasenwinkel\n  – Wirk
+ -\, Blind-\, Scheinleistung\nTG/Statik: Schwerpunkt (90 min)\n  – Schwe
+ rpunkt paralleler Kräfte\n  – Flächenschwerpunkt zusammengesetzter Fl
+ ächen (mit Aussparung)\n  – Linienschwerpunkt
+END:VEVENT
+BEGIN:VEVENT
+UID:24c37734bd559e9b3c74@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270107
+SUMMARY:☦ Weihnachtsfasten
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab9628b90eba28c8bdec@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:☦ Geburt Christi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6138193faad3898ea5ca@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:☦ Theophanie
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fcdf463011bf571e389c@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:☦ Darstellung des Herrn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd3911e98f02946ba0db@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:☦ Verkündigung
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e57e893257e170f80e8@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:☦ Palmsonntag
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06bc80890a7e151f6d8a@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:☦ Pascha – Christus ist auferstanden
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:089cad9416f8b7ec69d8@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:☦ Christi Himmelfahrt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1d16b0331260cf43305@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:☦ Pfingsten – Dreifaltigkeit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:38490b3e2a38d99f6bf6@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:☦ Verklärung des Herrn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e8574d6645dd5e48e471@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:☦ Entschlafen der Gottesgebärerin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2480385c32cfd10b43aa@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:☦ Geburt der Gottesgebärerin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:50e56c2c3acb28c534e0@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20270928
+SUMMARY:☦ Kreuzerhöhung
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4d0dfc8a326430e45a37@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:☦ Schutz der Gottesgebärerin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:64a950c835e68682c04f@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:☦ Einführung der Gottesgebärerin
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8be9280e1b8f2e6d710c@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270502
+SUMMARY:☦ Große Fastenzeit
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:df130da5b1659cac3f46@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270712
+SUMMARY:☦ Apostelfasten
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:93583efc316b899c57db@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270828
+SUMMARY:☦ Entschlafensfasten
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e1fa036cbc156949de7@trainings-cockpit
+DTSTAMP:20261219T181713Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20280107
+SUMMARY:☦ Weihnachtsfasten
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
